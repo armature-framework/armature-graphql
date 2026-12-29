@@ -9,6 +9,12 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-29
+
+### Changed
+
+- Repository and homepage links point to the `armature-framework` organization. No code changes.
+
 ## [0.9.0] - 2026-12-04
 
 ### Changed
